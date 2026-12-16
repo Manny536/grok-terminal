@@ -70,7 +70,8 @@ h < 1         → evaluator non-sovereignty preserved
 | **claude-v6** | RETIRED-AS-INDEX · archive ledger |
 | **GPT-v2-excellence-engine-** | Solance / GPT EE continuity |
 | **kakeyalogic** | Math record · whitepaper · typed transformation |
-| **excellence-engine-v4** | Compactness gate · evidence bundle |
+| **excellence-engine-v4** | Compactness gate · evidence bundle · analog-digital mirror lens |
+| **researchengineeringreports** | Cowork skill `analog-digital-mirror` |
 | **LoveLabs-LCA** | CUP · BD-AI · public module |
 | **peaice-index** | Hosted KNS UI |
 

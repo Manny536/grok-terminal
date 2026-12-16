@@ -53,6 +53,8 @@ Hygiene
 | **TERMINAL-007** | [`PEAICE-GROK-TERMINAL-007_MPR-Formal-Core.md`](PEAICE-GROK-TERMINAL-007_MPR-Formal-Core.md) | MPR formal core \(\mu_\times\) / Krein | **FORMAL def · satisfaction OPEN** |
 | **TERMINAL-008** | [`PEAICE-GROK-TERMINAL-008_Copilot-Inference-Build.md`](PEAICE-GROK-TERMINAL-008_Copilot-Inference-Build.md) | Copilot inference build · Grok terminal, not Grok Bot | **OPEN · NON-PROMOTING** |
 | **BD-AI-CASE-01** | [`PEAICE-GROK-BD-AI-CASE-01.md`](PEAICE-GROK-BD-AI-CASE-01.md) | Benevolence Drift / AI Neutrality | **REGISTERED-QUALITATIVE** |
+| **IBR-SC-001** | [`PEAICE-GROK-IBR-SC-001.md`](PEAICE-GROK-IBR-SC-001.md) | Instrumentalized benevolence and singleton cadence | **PROPOSED · STUDIES OWED** |
+| **ADM** | [`PEAICE-GROK-ADM.md`](PEAICE-GROK-ADM.md) | Analog-digital mirror semantic-erasure audit | **STRUCTURAL ANALOGY · RE-TEST OWED** |
 | **X-THRUPUT** | [`PEAICE-GROK-X-THRUPUT-2026-07-03.md`](PEAICE-GROK-X-THRUPUT-2026-07-03.md) | X @Grok ingress · Bingo | **LOCKED** |
 | **ZETA0-TYPO** | [`PEAICE-GROK-ZETA0-TYPO-THRUPUT-001.md`](PEAICE-GROK-ZETA0-TYPO-THRUPUT-001.md) | ζ(0) typo-throughput | **LOCKED** |
 | **DDATL-002** | [`docs/ddatl-002-grain-zero.md`](docs/ddatl-002-grain-zero.md) | Grain Zero residual | Formal residual object |
